@@ -1,6 +1,6 @@
 # Trí Tuệ Nhân Tạo Nâng Cao (Advanced Artificial Intelligence)
 
-Kho lưu trữ bài tập lý thuyết, bài tập giữa kỳ và bài thực hành môn **Trí tuệ nhân tạo nâng cao** tại Trường Đại học Sài Gòn (SGU).
+Kho lưu trữ bài tập lý thuyết, bài tập giữa kỳ và bài thực hành (Jupyter Notebook `.ipynb`) môn **Trí tuệ nhân tạo nâng cao** tại Trường Đại học Sài Gòn (SGU).
 
 ---
 
@@ -41,6 +41,22 @@ TriTueNhanTaoNangCao/
 │       ├── M01 - Bai tap_DangNhatDuc_3123410082.pdf. (1).pdf
 │       └── M02 - Bai tap_DangNhatDuc_3123410082 (1).pdf
 ├── ThucHanh/
+│   ├── Tuan2/
+│   │   └── TH00_IntelligentAgents_DangNhatDuc_3123410082.ipynb
+│   ├── Tuan4/
+│   │   └── TH01_AISearch_DangNhatDuc_3123410082.ipynb
+│   ├── Tuan6/
+│   │   └── TH02_AIGame_CSP_DangNhatDuc_3123410082.ipynb
+│   ├── Tuan7/
+│   │   ├── TH03_KnowledgeReasoning_DangNhatDuc_3123410082.ipynb
+│   │   └── TH04_Planning_GraphPlan_DangNhatDuc_3123410082.ipynb
+│   ├── Tuan8/
+│   │   └── TH05_Bayes_Decision_DangNhatDuc_3123410082.ipynb
+│   ├── Tuan9/
+│   │   └── TH06_ANN_GradientDescent_DangNhatDuc_3123410082.ipynb
+│   └── Midterm/
+│       ├── TH_M01_MLP_Backprop_DangNhatDuc_3123410082.ipynb
+│       └── TH_M02_TongHop_AI_DangNhatDuc_3123410082.ipynb
 └── README.md
 ```
 
@@ -51,18 +67,18 @@ TriTueNhanTaoNangCao/
 | Tuần | Thời gian | Chủ đề / Nội dung chính | Bài tập Lý thuyết (`LyThuyet/`) | Thực hành (`ThucHanh/`) |
 | :---: | :---: | :--- | :--- | :--- |
 | **Tuần 1** | 12/09/2026 – 18/09/2026 | Giới thiệu học phần, Tổng quan về Trí tuệ nhân tạo & Tác tử thông minh | — | — |
-| **Tuần 2** | 19/09/2026 – 25/09/2026 | Thảo luận: 4 hướng tiếp cận AI, Hàm mục tiêu & Intelligent Agents (PEAS, Môi trường) | [BT01 Discussion](./LyThuyet/Tuan2/bt01_discussion_DangNhatDuc_3123410082%20%281%29.docx) | — |
+| **Tuần 2** | 19/09/2026 – 25/09/2026 | Thảo luận: 4 hướng tiếp cận AI, Hàm mục tiêu & Intelligent Agents (PEAS, Môi trường) | [BT01 Discussion](./LyThuyet/Tuan2/bt01_discussion_DangNhatDuc_3123410082%20%281%29.docx) | [TH00 Intelligent Agents](./ThucHanh/Tuan2/TH00_IntelligentAgents_DangNhatDuc_3123410082.ipynb) |
 | **Tuần 3** | 26/09/2026 – 02/10/2026 | Giải quyết vấn đề bằng tìm kiếm: Tìm kiếm mù (Uninformed) & Tìm kiếm có thông tin (Informed) | — | — |
-| **Tuần 4** | 03/10/2026 – 09/10/2026 | Bài tập Tìm kiếm & Heuristic (BFS, DFS, IDS, UCS, Greedy, A*, Tháp Hà Nội, Mê cung xe) | [EX01 AI Search](./LyThuyet/Tuan4/ex01_AISearch_DangNhatDuc_3123410082%20%281%29.pdf) | *Đang cập nhật* |
+| **Tuần 4** | 03/10/2026 – 09/10/2026 | Bài tập Tìm kiếm & Heuristic (BFS, DFS, IDS, UCS, Greedy, A*, Tháp Hà Nội, Mê cung xe) | [EX01 AI Search](./LyThuyet/Tuan4/ex01_AISearch_DangNhatDuc_3123410082%20%281%29.pdf) | [TH01 AI Search](./ThucHanh/Tuan4/TH01_AISearch_DangNhatDuc_3123410082.ipynb) |
 | **Tuần 5** | 10/10/2026 – 16/10/2026 | Bài toán thỏa mãn ràng buộc (CSP) & Tìm kiếm đối kháng trong trò chơi (Adversarial Search) | — | — |
-| **Tuần 6** | 17/10/2026 – 23/10/2026 | Bài tập CSP & Game trong AI (Minimax, Alpha-Beta, Expectimax, Forward Checking, MAC/AC-3) | [EX03 AI Game & CSP](./LyThuyet/Tuan6/ex03_AIGame_DangNhatDuc_3123410082.pdf) | *Đang cập nhật* |
-| **Tuần 7** | 24/10/2026 – 30/10/2026 | Biểu diễn tri thức, Suy luận logic (CNF, Hợp giải, Wumpus, FOL, Ontology, RAG) & Lập kế hoạch (GraphPlan) | [BT04 Knowledge & Reasoning](./LyThuyet/Tuan7/BT04_KnowledgeReasoning_DangNhatDuc_3123410082.pdf)<br>[BT05 Classical Planning & GraphPlan](./LyThuyet/Tuan7/BT05_Planning_Dang_Nhat_Duc_3123410082%20%281%29.pdf) | *Đang cập nhật* |
-| **Tuần 8** | 31/10/2026 – 06/11/2026 | Suy luận xác suất, Mạng Bayes, Decision Network (MEU) & Phân lớp Naïve Bayes | [BT06 Bayes & Decision](./LyThuyet/Tuan8/BT06_Bayes_%C4%90%E1%BA%B7ng%20Nh%E1%BA%ADt%20%C4%90%E1%BB%A9c_3123410082.pdf) | *Đang cập nhật* |
-| **Tuần 9** | 07/11/2026 – 13/11/2026 | Mạng nơ-ron nhân tạo (Perceptron, MLP, Backpropagation) & Batch Gradient Descent | [BT07 ANN & Batch GD](./LyThuyet/Tuan9/BT07_ML_DangNhatDuc_3123410082.pdf) | *Đang cập nhật* |
-| **Tuần 10** | 14/11/2026 – 20/11/2026 | Ôn tập & Bài tập Giữa kỳ (MLP, A*, Minimax/Alpha-Beta, Mạng Bayes, Goal Stack Planning, Naïve Bayes) | [Midterm M01](./LyThuyet/Midterm/M01%20-%20Bai%20tap_DangNhatDuc_3123410082.pdf.%20%281%29.pdf)<br>[Midterm M02](./LyThuyet/Midterm/M02%20-%20Bai%20tap_DangNhatDuc_3123410082%20%281%29.pdf) | *Đang cập nhật* |
-| **Tuần 11** | 21/11/2026 – 27/11/2026 | Học sâu & Các kiến trúc mạng nâng cao | — | *Đang cập nhật* |
-| **Tuần 12** | 28/11/2026 – 04/12/2026 | Thực hành tổng hợp các mô hình AI & Học máy | — | *Đang cập nhật* |
-| **Tuần 13** | 05/12/2026 – 11/12/2026 | Hoàn thiện bài thực hành & Báo cáo | — | *Đang cập nhật* |
+| **Tuần 6** | 17/10/2026 – 23/10/2026 | Bài tập CSP & Game trong AI (Minimax, Alpha-Beta, Expectimax, Forward Checking, MAC/AC-3) | [EX03 AI Game & CSP](./LyThuyet/Tuan6/ex03_AIGame_DangNhatDuc_3123410082.pdf) | [TH02 AI Game & CSP](./ThucHanh/Tuan6/TH02_AIGame_CSP_DangNhatDuc_3123410082.ipynb) |
+| **Tuần 7** | 24/10/2026 – 30/10/2026 | Biểu diễn tri thức, Suy luận logic (CNF, Hợp giải, Wumpus, FOL, Ontology, RAG) & Lập kế hoạch (GraphPlan) | [BT04 Knowledge & Reasoning](./LyThuyet/Tuan7/BT04_KnowledgeReasoning_DangNhatDuc_3123410082.pdf)<br>[BT05 Classical Planning & GraphPlan](./LyThuyet/Tuan7/BT05_Planning_Dang_Nhat_Duc_3123410082%20%281%29.pdf) | [TH03 Knowledge & Reasoning](./ThucHanh/Tuan7/TH03_KnowledgeReasoning_DangNhatDuc_3123410082.ipynb)<br>[TH04 Planning & GraphPlan](./ThucHanh/Tuan7/TH04_Planning_GraphPlan_DangNhatDuc_3123410082.ipynb) |
+| **Tuần 8** | 31/10/2026 – 06/11/2026 | Suy luận xác suất, Mạng Bayes, Decision Network (MEU) & Phân lớp Naïve Bayes | [BT06 Bayes & Decision](./LyThuyet/Tuan8/BT06_Bayes_%C4%90%E1%BA%B7ng%20Nh%E1%BA%ADt%20%C4%90%E1%BB%A9c_3123410082.pdf) | [TH05 Bayes & Decision](./ThucHanh/Tuan8/TH05_Bayes_Decision_DangNhatDuc_3123410082.ipynb) |
+| **Tuần 9** | 07/11/2026 – 13/11/2026 | Mạng nơ-ron nhân tạo (Perceptron, MLP, Backpropagation) & Batch Gradient Descent | [BT07 ANN & Batch GD](./LyThuyet/Tuan9/BT07_ML_DangNhatDuc_3123410082.pdf) | [TH06 ANN & Gradient Descent](./ThucHanh/Tuan9/TH06_ANN_GradientDescent_DangNhatDuc_3123410082.ipynb) |
+| **Tuần 10** | 14/11/2026 – 20/11/2026 | Ôn tập & Bài tập Giữa kỳ (MLP, A*, Minimax/Alpha-Beta, Mạng Bayes, Goal Stack Planning, Naïve Bayes) | [Midterm M01](./LyThuyet/Midterm/M01%20-%20Bai%20tap_DangNhatDuc_3123410082.pdf.%20%281%29.pdf)<br>[Midterm M02](./LyThuyet/Midterm/M02%20-%20Bai%20tap_DangNhatDuc_3123410082%20%281%29.pdf) | [TH Midterm M01](./ThucHanh/Midterm/TH_M01_MLP_Backprop_DangNhatDuc_3123410082.ipynb)<br>[TH Midterm M02](./ThucHanh/Midterm/TH_M02_TongHop_AI_DangNhatDuc_3123410082.ipynb) |
+| **Tuần 11** | 21/11/2026 – 27/11/2026 | Học sâu & Các kiến trúc mạng nâng cao | — | — |
+| **Tuần 12** | 28/11/2026 – 04/12/2026 | Thực hành tổng hợp các mô hình AI & Học máy | — | — |
+| **Tuần 13** | 05/12/2026 – 11/12/2026 | Hoàn thiện bài thực hành & Báo cáo | — | — |
 | **Tuần 14** | 12/12/2026 – 18/12/2026 | Tổng kết nội dung lý thuyết & Thực hành | — | — |
 | **Tuần 15** | 19/12/2026 – 25/12/2026 | Ôn tập cuối kỳ | — | — |
 
@@ -70,7 +86,7 @@ TriTueNhanTaoNangCao/
 
 ## Chi tiết các bài tập đã thực hiện
 
-### 1. Bài tập theo tuần (`LyThuyet/`)
+### 1. Bài tập Lý thuyết theo tuần (`LyThuyet/`)
 
 - **Tuần 2 (19/09/2026 – 25/09/2026) — [bt01_discussion_DangNhatDuc_3123410082 (1).docx](./LyThuyet/Tuan2/bt01_discussion_DangNhatDuc_3123410082%20%281%29.docx)**
   - Phần A: Tổng quan AI, 4 cách tiếp cận AI (*Think/Act like a human*, *Think/Act rationally*), vấn đề căn chỉnh mục tiêu (*Goal/Reward Alignment*).
@@ -102,13 +118,17 @@ TriTueNhanTaoNangCao/
 
 ### 2. Bài tập Giữa kỳ (`LyThuyet/Midterm/`)
 
-- **[M01 - Bai tap_DangNhatDuc_3123410082.pdf. (1).pdf](./LyThuyet/Midterm/M01%20-%20Bai%20tap_DangNhatDuc_3123410082.pdf.%20%281%29.pdf)**
-  - Thiết kế kiến trúc mạng MLP, lựa chọn hàm kích hoạt và hàm mất mát cho bài toán Hồi quy (*MSE*), Phân loại nhị phân (*Sigmoid + BCE*) và Phân loại đa lớp (*Softmax + Categorical Cross-Entropy*).
-  - Tính toán chi tiết từng bước lan truyền xuôi, đạo hàm riêng theo quy tắc chuỗi (*Chain Rule*), cập nhật tham số và đánh giá độ giảm hàm mất mát trên MLP với ReLU & Softmax.
+- **[M01 - Bai tap_DangNhatDuc_3123410082.pdf. (1).pdf](./LyThuyet/Midterm/M01%20-%20Bai%20tap_DangNhatDuc_3123410082.pdf.%20%281%29.pdf)**: Thiết kế kiến trúc MLP (Regression, Binary & Multi-class Classification), lan truyền xuôi, lan truyền ngược với ReLU & Softmax + Cross-Entropy.
+- **[M02 - Bai tap_DangNhatDuc_3123410082 (1).pdf](./LyThuyet/Midterm/M02%20-%20Bai%20tap_DangNhatDuc_3123410082%20%281%29.pdf)**: Bài toán 3 bình nước với A*, Minimax & Alpha-Beta, Mạng Bayes (*WetGrass*), Thế giới khối (*Goal Stack Planning*) và Naïve Bayes (*Laplace Smoothing*).
 
-- **[M02 - Bai tap_DangNhatDuc_3123410082 (1).pdf](./LyThuyet/Midterm/M02%20-%20Bai%20tap_DangNhatDuc_3123410082%20%281%29.pdf)**
-  - Mô hình hóa không gian trạng thái và giải bài toán 3 bình nước (`8L`, `5L`, `3L`) bằng thuật toán A*.
-  - Giải thuật Minimax và cắt tỉa Alpha-Beta trên cây trò chơi 4 tầng.
-  - Suy luận xác suất trên Mạng Bayes (*Cloudy – Sprinkler – Rain – WetGrass*).
-  - Lập kế hoạch trong Thế giới khối (*Blocks World*) bằng phương pháp chồng mục tiêu (*Goal Stack Planning*).
-  - Phân loại phương tiện (*Bicycle / Car / Motorbike*) bằng Naïve Bayes kết hợp *Laplace Smoothing*.
+### 3. Bài tập Thực hành Jupyter Notebook (`ThucHanh/`)
+
+- **[TH00_IntelligentAgents_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan2/TH00_IntelligentAgents_DangNhatDuc_3123410082.ipynb)**: Mô phỏng môi trường *Vacuum World* (quan sát đầy đủ vs một phần), so sánh 3 lớp tác tử ($f_A$, $f_B$, $f_C$) và minh họa vấn đề *Reward Alignment*.
+- **[TH01_AISearch_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan4/TH01_AISearch_DangNhatDuc_3123410082.ipynb)**: Cài đặt BFS, DFS, IDS, UCS, Greedy, A*; tự động kiểm tra *Admissible/Consistent*; giải bài toán Tháp Hà Nội ($3^n$) và Mê cung xe trên trạng thái $(x, y, \text{dir}, v)$.
+- **[TH02_AIGame_CSP_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan6/TH02_AIGame_CSP_DangNhatDuc_3123410082.ipynb)**: Minimax, Alpha-Beta Pruning, mô phỏng Monte Carlo Expectimax vs Minimax, CSP (*Forward Checking* & *MAC/AC-3*), cây Pacman–Casper $(u, v)$ và *Dynamic A\**.
+- **[TH03_KnowledgeReasoning_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan7/TH03_KnowledgeReasoning_DangNhatDuc_3123410082.ipynb)**: Bảng chân trị, Thế giới Wumpus, Hợp giải mệnh đề CNF, Suy diễn tiến/lùi, thuật toán MGU & Hợp giải vị từ FOL, bao đóng Ontology, Perplexity, truy xuất RAG và lập lịch đường găng DAG.
+- **[TH04_Planning_GraphPlan_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan7/TH04_Planning_GraphPlan_DangNhatDuc_3123410082.ipynb)**: Cài đặt bộ máy *GraphPlan* từ đầu (No-op, 3 loại Action Mutex, Proposition Mutex, trích xuất kế hoạch song song) kiểm chứng trên bài toán Cần cẩu, Pinky, Valet Parking và đối chiếu với BFS tuần tự.
+- **[TH05_Bayes_Decision_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan8/TH05_Bayes_Decision_DangNhatDuc_3123410082.ipynb)**: Cập nhật Bayes, nguyên lý MEU, lớp `BayesianNetwork` (*Exact Enumeration*, *Prior/Rejection Sampling*, *Gibbs MCMC*), *Decision Network* và bộ phân lớp `MixedNaiveBayes` (Gaussian PDF + Laplace Smoothing).
+- **[TH06_ANN_GradientDescent_DangNhatDuc_3123410082.ipynb](./ThucHanh/Tuan9/TH06_ANN_GradientDescent_DangNhatDuc_3123410082.ipynb)**: Perceptron 2D, cổng `OR`/`AND`, MLP 3 neuron, Backpropagation trên MLP Sigmoid, Hồi quy tuyến tính Batch GD và phân tích trực quan hiện tượng *Vanishing Gradient*.
+- **[TH_M01_MLP_Backprop_DangNhatDuc_3123410082.ipynb](./ThucHanh/Midterm/TH_M01_MLP_Backprop_DangNhatDuc_3123410082.ipynb)**: Kiểm chứng kiến trúc 31 tham số, đạo hàm giải tích vs đạo hàm số (*Gradient Check*) cho MLP ReLU/MSE và Softmax/Cross-Entropy.
+- **[TH_M02_TongHop_AI_DangNhatDuc_3123410082.ipynb](./ThucHanh/Midterm/TH_M02_TongHop_AI_DangNhatDuc_3123410082.ipynb)**: Giải bài toán 3 bình nước bằng A*, Minimax & Alpha-Beta 4 tầng, Mạng Bayes *WetGrass*, bộ lập kế hoạch *Goal Stack Planner* cho *Blocks World* và phân lớp phương tiện Naïve Bayes.
